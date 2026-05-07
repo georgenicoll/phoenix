@@ -1,0 +1,7 @@
+arize-phoenix
+crewai
+crewai-tools
+openinference-instrumentation-crewai
+openinference-instrumentation-openai
+openai
+setuptools
